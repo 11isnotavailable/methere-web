@@ -1,0 +1,80 @@
+[
+  {
+    "id": "cross-psych",
+    "dataset": "Cross-Psych-101",
+    "value": 46.07,
+    "unit": "%",
+    "model": "MeThere Flash",
+    "date": "2026-12-02",
+    "sample": {
+      "en": "120 participants · 3,600 cross-task pairs · mean of 3 seeds",
+      "zh": "120 名参与者 · 3,600 个跨任务配对 · 三种子均值"
+    },
+    "label": {
+      "en": "First-decision accuracy",
+      "zh": "首次决策准确率"
+    },
+    "protocol": {
+      "en": "Real human behavior prediction across tasks, adapted using the participant’s own history.",
+      "zh": "基于本人历史适配，预测真人在不同任务中的首次决策。"
+    },
+    "comparison": {
+      "name": "Cross-Qwentaur",
+      "value": 39.64,
+      "label": {
+        "en": "Cross-Qwentaur",
+        "zh": "Cross-Qwentaur"
+      }
+    },
+    "highlight": {
+      "en": "+16.22% relative to Cross-Qwentaur",
+      "zh": "较 Cross-Qwentaur 相对提升 16.22%"
+    },
+    "limitations": {
+      "en": "MeThere Flash achieves 46.07% first-decision accuracy, compared with 39.64% for our reproduction of Cross-Qwentaur: a gain of 6.43 percentage points, or 16.22% relative improvement. Results use participant-history adaptation and the mean of three seeds.",
+      "zh": "MeThere Flash 首次决策准确率达到 46.07%，Cross-Qwentaur 复现对照为 39.64%，提升 6.43 个百分点，相对提升 16.22%。评测采用本人历史适配，结果按三种子均值报告。"
+    },
+    "publicationStatus": "review-before-production",
+    "sourceUrl": null,
+    "sotaVerified": false
+  },
+  {
+    "id": "methere-bench",
+    "dataset": "MeThereBench",
+    "value": 92.36,
+    "unit": "%",
+    "model": "MeThere · reported experiment",
+    "date": "2026-12-02",
+    "sample": {
+      "en": "63 held-out questions · synthetic stable preferences",
+      "zh": "63 道留出题 · 合成稳定偏好子集"
+    },
+    "label": {
+      "en": "After 40 selected interactions",
+      "zh": "40 次主动交互后的准确率"
+    },
+    "protocol": {
+      "en": "Active exploration on a synthetic-persona / AI-teacher stable-preference benchmark.",
+      "zh": "在合成人格 / AI 教师稳定偏好基准上，主动选择 40 道问题进行个体探索。"
+    },
+    "comparison": {
+      "name": "Random 40",
+      "value": 89.89,
+      "label": {
+        "en": "40 randomly selected questions",
+        "zh": "随机选择 40 道题"
+      }
+    },
+    "highlight": {
+      "en": "92.36% accuracy with 40 selected interactions",
+      "zh": "仅需 40 次主动交互，准确率达 92.36%"
+    },
+    "limitations": {
+      "en": "With 40 actively selected interactions, accuracy reaches 92.36%, compared with 89.89% for 40 randomly selected questions. Evaluation uses 63 held-out questions from a synthetic-persona / AI-teacher stable-preference subset.",
+      "zh": "主动选择 40 道问题，准确率达到 92.36%，随机选择 40 道问题为 89.89%。评测基于合成人格 / AI 教师稳定偏好子集的 63 道留出题。"
+    },
+    "publicationStatus": "review-before-production",
+    "sourceUrl": null,
+    "sotaVerified": false
+  }
+]

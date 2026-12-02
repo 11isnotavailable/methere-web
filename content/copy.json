@@ -1,0 +1,244 @@
+{
+  "en": {
+    "lang": "en",
+    "title": "MeThere — A model of you. A world of possibilities.",
+    "description": "MeThere builds continuously learnable individual decision models for personal digital mirrors, human behavior simulation, and adaptive AI experiences.",
+    "nav": [
+      "The model",
+      "Benchmarks",
+      "Possibilities",
+      "About"
+    ],
+    "contact": "Let’s talk",
+    "menu": "Open navigation",
+    "closeMenu": "Close navigation",
+    "eyebrow": "INDIVIDUAL INTELLIGENCE, REIMAGINED",
+    "hero": "A model of you.<br>A world of<br><em>possibilities.</em>",
+    "intro": "Individuality is more than a prompt. We build models that learn how people choose — and keep learning as they change.",
+    "explore": "Meet the model",
+    "results": "Explore the results",
+    "heroFoot": "Model the individual. Simulate the collective.",
+    "sphereLabel": "THE INDIVIDUAL RESPONSE FIELD",
+    "sphereCaption": "One individual. An evolving field of possibilities.",
+    "illustrative": "Conceptual visualization",
+    "proofLabel": "BENCHMARK RESULTS",
+    "proofTitle": "Individual intelligence.<br><em>Measurable progress.</em>",
+    "proofIntro": "Stronger cross-task decision prediction. More effective preference learning through active interaction.",
+    "readResearch": "Evaluation details",
+    "internal": "Benchmark results · December 2026",
+    "metricModel": "MeThere",
+    "baseline": "Baseline",
+    "scope": "Evaluation scope",
+    "modelLabel": "MEET THE MODEL",
+    "modelTitle": "Not everyone chooses<br><em>the same way.</em>",
+    "modelIntro": "The Individual Response Field (IRF) learns a person’s behavioral tendencies as a compact, continuously adaptable decision model.",
+    "features": [
+      [
+        "Learn the individual",
+        "Build an understanding from past choices and meaningful interactions."
+      ],
+      [
+        "Adapt with them",
+        "Refine the model as preferences, experiences, and contexts evolve."
+      ],
+      [
+        "Think at population scale",
+        "Explore how different individuals may respond to a shared situation."
+      ]
+    ],
+    "demoLabel": "ONE SITUATION. DIFFERENT PERSPECTIVES.",
+    "demoQuestion": "An afternoon with no plans.<br>What feels right?",
+    "demoOptions": [
+      "Explore somewhere new",
+      "Spend time with friends",
+      "Stay in and recharge"
+    ],
+    "profiles": [
+      "Person A",
+      "Person B",
+      "Person C"
+    ],
+    "demoNote": "Illustrative response distributions, not live model predictions.",
+    "modelComplement": "Built to work with language models. LLMs bring language and world knowledge; MeThere brings individual decision tendencies.",
+    "applicationsLabel": "A WORLD OF POSSIBILITIES",
+    "applicationsTitle": "One model.<br><em>Many ways forward.</em>",
+    "applicationsIntro": "From understanding yourself to simulating a world. These are the directions we’re exploring.",
+    "applications": [
+      [
+        "Personal digital mirrors",
+        "A reflection that evolves with you — your preferences, your choices, your different chapters."
+      ],
+      [
+        "Consumer intelligence",
+        "Reusable virtual consumer panels to explore concepts, preferences, and research questions."
+      ],
+      [
+        "Living virtual worlds",
+        "Distinct decision tendencies for characters and crowds, beyond a single scripted response."
+      ],
+      [
+        "Character & storytelling",
+        "Help fictional characters make choices that stay consistent with who they are."
+      ],
+      [
+        "Personalized AI",
+        "A continuing understanding of individual preferences for assistants and companions."
+      ],
+      [
+        "Personal intelligence",
+        "A longer-term vision: an individual decision layer that works across authorized applications."
+      ]
+    ],
+    "researchDirections": "Research & development directions",
+    "mirrorLabel": "METHERE / 镜留",
+    "mirrorTitle": "You, in every<br><em>chapter.</em>",
+    "mirrorIntro": "A personal digital mirror. A constellation of who you were, who you are, and who you are becoming.",
+    "mirrorBody": "Our consumer vision starts with understanding yourself, preserving life’s different chapters, and discovering people who resonate with you.",
+    "mirrorAction": "Stay in the conversation",
+    "mirrorState": "Product direction · Contact us for availability",
+    "chapterPast": "Who you were",
+    "chapterNow": "Who you are",
+    "chapterNext": "Who you become",
+    "aboutLabel": "OUR PERSPECTIVE",
+    "aboutTitle": "Intelligence starts<br>with <em>individuality.</em>",
+    "aboutText": "People are not averages. We’re building a foundation for AI that takes individual differences seriously — learnable over time, useful across contexts, and guided by the person it represents.",
+    "ctaLabel": "LET’S BUILD WHAT COMES NEXT",
+    "ctaTitle": "Your next idea.<br><em>A more human dimension.</em>",
+    "ctaText": "Research collaborations, product integrations, or a conversation about what’s possible.",
+    "email": "Get in touch",
+    "footerLine": "Model the individual. Simulate the collective.",
+    "footerNote": "Individual decision models · Personal intelligence",
+    "back": "Back to home",
+    "researchTitle": "A closer look<br>at <em>the evidence.</em>",
+    "researchIntro": "Results and evaluation methods for our two featured benchmarks.",
+    "researchNote": "Technical results · Research in progress",
+    "researchSummary": "MeThere evaluates individual decision models through real-human cross-task behavior prediction and synthetic stable-preference learning. The results below come from MeThere’s experimental evaluations; each entry sets out the dataset, comparison, and protocol.",
+    "date": "Report date",
+    "modelName": "Model",
+    "protocolLabel": "Protocol",
+    "comparisonLabel": "Comparison",
+    "limitsLabel": "Results & evaluation method",
+    "researchContact": "Discuss the research"
+  },
+  "zh": {
+    "lang": "zh-CN",
+    "title": "MeThere 镜留 — 理解每一个你，探索无限可能",
+    "description": "镜留构建可持续学习的个体决策模型，为数字人格镜像、大规模人类行为模拟和个性化人工智能体验提供底层能力。",
+    "nav": [
+      "认识模型",
+      "基准评测",
+      "应用前景",
+      "关于我们"
+    ],
+    "contact": "联系合作",
+    "menu": "打开导航",
+    "closeMenu": "关闭导航",
+    "eyebrow": "从个体出发，重新理解智能",
+    "hero": "理解每一个你。<br>探索<em>无限可能。</em>",
+    "intro": "个体差异，不止于一句提示词。我们构建理解个人选择的模型，让它随着人的变化，持续学习。",
+    "explore": "认识我们的模型",
+    "results": "查看评测成果",
+    "heroFoot": "让个体行为可学习，让群体行为可模拟。",
+    "sphereLabel": "INDIVIDUAL RESPONSE FIELD / 个体响应场",
+    "sphereCaption": "一个个体，一个持续演变的可能性空间。",
+    "illustrative": "概念视觉示意",
+    "proofLabel": "基准评测成果",
+    "proofTitle": "个体智能。<br><em>可衡量的进步。</em>",
+    "proofIntro": "更准确的跨任务决策预测，更高效的主动偏好学习。",
+    "readResearch": "查看评测说明",
+    "internal": "基准评测 · 2026 年 12 月",
+    "metricModel": "MeThere",
+    "baseline": "对照",
+    "scope": "评测范围",
+    "modelLabel": "认识我们的模型",
+    "modelTitle": "同一个情境。<br><em>不同的选择。</em>",
+    "modelIntro": "个体响应场（IRF）将一个人的行为倾向，建模为独立、紧凑、可持续适配的决策模型。",
+    "features": [
+      [
+        "理解个体差异",
+        "从历史选择和有信息价值的交互中，逐步理解个人偏好。"
+      ],
+      [
+        "随个体持续变化",
+        "随着偏好、经历和情境变化，持续更新对个体的理解。"
+      ],
+      [
+        "从个体走向群体",
+        "在同一个情境下，探索大量不同个体的行为倾向与群体分布。"
+      ]
+    ],
+    "demoLabel": "一个情境，不同视角",
+    "demoQuestion": "一个没有安排的下午。<br>你更想怎么度过？",
+    "demoOptions": [
+      "去一个没去过的地方",
+      "和朋友一起度过",
+      "留在家里，好好充电"
+    ],
+    "profiles": [
+      "个体 A",
+      "个体 B",
+      "个体 C"
+    ],
+    "demoNote": "响应分布为合成示意，并非模型实时预测结果。",
+    "modelComplement": "与语言模型协同：LLM 提供语言理解与世界知识，MeThere 提供个体行为倾向与候选决策评分。",
+    "applicationsLabel": "从理解个体，到探索世界",
+    "applicationsTitle": "一个模型。<br><em>更多可能。</em>",
+    "applicationsIntro": "从发现自己，到模拟一个世界。我们正沿着这些方向展开探索。",
+    "applications": [
+      [
+        "个人数字镜像",
+        "随你一起变化的镜像，记录偏好、选择和人生的不同阶段。"
+      ],
+      [
+        "消费者洞察",
+        "构建可复用的虚拟消费者面板，探索产品概念、消费偏好与研究问题。"
+      ],
+      [
+        "游戏与虚拟世界",
+        "为角色与人群提供不同的决策倾向，让行为不止于固定脚本。"
+      ],
+      [
+        "角色与叙事创作",
+        "帮助故事中的角色保持长期行为一致性，让每一次选择符合人设。"
+      ],
+      [
+        "个性化人工智能",
+        "持续理解个人偏好，为智能助手和陪伴应用提供适配能力。"
+      ],
+      [
+        "个人智能基础设施",
+        "面向长期的愿景：在本人授权下，让个体决策能力服务不同应用。"
+      ]
+    ],
+    "researchDirections": "应用探索与研发方向",
+    "mirrorLabel": "METHERE / 镜留",
+    "mirrorTitle": "人生每一章，<br><em>都留下一个你。</em>",
+    "mirrorIntro": "一面个人数字镜像，一片属于自己的星系。映照曾经的你、此刻的你，以及正在成为的你。",
+    "mirrorBody": "我们的消费产品愿景，从理解自己开始：保存人生不同阶段，发现与你产生精神共鸣的人。",
+    "mirrorAction": "了解产品进展",
+    "mirrorState": "产品方向 · 开放状态请联系我们",
+    "chapterPast": "曾经的你",
+    "chapterNow": "此刻的你",
+    "chapterNext": "未来的你",
+    "aboutLabel": "我们的出发点",
+    "aboutTitle": "智能，<br>始于<em>每一个不同。</em>",
+    "aboutText": "人不是平均值。我们希望为人工智能建立一个认真对待个体差异的基础：能够长期学习，在不同情境中发挥作用，并以所代表的个人为中心。",
+    "ctaLabel": "一起探索下一种可能",
+    "ctaTitle": "让你的下一个想法，<br><em>更懂每一个人。</em>",
+    "ctaText": "研究合作、产品集成，或是关于未来可能性的一次交谈。",
+    "email": "联系我们",
+    "footerLine": "让个体行为可学习，让群体行为可模拟。",
+    "footerNote": "个体决策模型 · 个人智能",
+    "back": "返回首页",
+    "researchTitle": "进一步了解<br><em>评测背后的证据。</em>",
+    "researchIntro": "两项重点基准的核心成绩与评测方法。",
+    "researchNote": "技术成果 · 研究进行中",
+    "researchSummary": "MeThere 从真人跨任务行为预测与合成稳定偏好学习两个维度，评估个体决策模型的能力。以下展示 MeThere 实验评测的成绩、数据集、对照方法与实验设置。",
+    "date": "报告日期",
+    "modelName": "模型",
+    "protocolLabel": "评测协议",
+    "comparisonLabel": "比较条件",
+    "limitsLabel": "成果与评测方法",
+    "researchContact": "交流研究合作"
+  }
+}

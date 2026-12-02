@@ -1,0 +1,12 @@
+dist/
+.DS_Store
+__pycache__/
+.preview/
+MeThere_Website_Codex_Brief.md
+3224591d8ab6df5f7e9f03ca0e8d1451.jpg
+.env
+.env.*
+!.env.example
+.aws/
+.codex/
+.agents/
